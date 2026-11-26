@@ -1,0 +1,90 @@
+{
+  "envelope_version": "1",
+  "snapshot_seq": 2,
+  "snapshot_id": "snap_76a785523ba2",
+  "generated_at": "2026-11-26T07:29:39Z",
+  "valid_until": "2026-11-26T07:44:39Z",
+  "verification": {
+    "nonce": "4eb3f0c624ead240",
+    "echo_required": true,
+    "content_digest": "d908a31da4bec3b7"
+  },
+  "coverage_note": "synthetic-fixture; coverage counters are not represented in the v2.0 cloud contract",
+  "snapshot": {
+    "schema_version": "2.0",
+    "snapshot_id": "snap_76a785523ba2",
+    "generated_at": "2026-11-26T07:29:39Z",
+    "skew_ms": 12,
+    "degraded": false,
+    "sources": [
+      {
+        "name": "codex",
+        "ok": true,
+        "observed_at": "2026-11-26T07:29:39Z",
+        "unavailable_reason": null
+      },
+      {
+        "name": "workbuddy",
+        "ok": true,
+        "observed_at": "2026-11-26T07:29:39Z",
+        "unavailable_reason": null
+      }
+    ],
+    "sessions": [
+      {
+        "agent_type": "codex",
+        "session_ref": "s_0000000000a1",
+        "package_id": "PKG-SYNTH-001",
+        "role": "main",
+        "execution_status": "IDLE",
+        "last_turn_outcome": "completed",
+        "last_turn_at": "2026-11-26T07:29:04Z",
+        "observed_at": "2026-11-26T07:29:39Z",
+        "last_activity_at": "2026-11-26T07:29:04Z",
+        "stale": true,
+        "confidence": "HIGH",
+        "repo_ref": "r_0000000000b2",
+        "worktree_ref": "w_0000000000c3",
+        "branch_ref": "b_0000000000d4",
+        "head": "0000000000000000000000000000000000000000",
+        "unavailable_reason": null
+      },
+      {
+        "agent_type": "workbuddy",
+        "session_ref": "s_0000000000a2",
+        "package_id": "PKG-SYNTH-002",
+        "role": "subagent",
+        "execution_status": "RUNNING",
+        "last_turn_outcome": "in_progress",
+        "last_turn_at": "2026-11-26T07:29:27Z",
+        "observed_at": "2026-11-26T07:29:39Z",
+        "last_activity_at": "2026-11-26T07:29:27Z",
+        "stale": false,
+        "confidence": "LOW",
+        "repo_ref": "r_0000000000b2",
+        "worktree_ref": null,
+        "branch_ref": "b_0000000000d4",
+        "head": "0000000000000000000000000000000000000000",
+        "unavailable_reason": null
+      },
+      {
+        "agent_type": "workbuddy",
+        "session_ref": "s_0000000000a3",
+        "package_id": null,
+        "role": "unknown",
+        "execution_status": "UNKNOWN",
+        "last_turn_outcome": "unknown",
+        "last_turn_at": null,
+        "observed_at": "2026-11-26T07:29:39Z",
+        "last_activity_at": null,
+        "stale": false,
+        "confidence": "NONE",
+        "repo_ref": null,
+        "worktree_ref": null,
+        "branch_ref": null,
+        "head": null,
+        "unavailable_reason": "NO_EXECUTION_EVIDENCE"
+      }
+    ]
+  }
+}
