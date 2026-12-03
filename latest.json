@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 4647,
-  "snapshot_id": "snap_458f50b08b8a",
-  "generated_at": "2026-12-03T11:11:53Z",
-  "valid_until": "2026-12-03T11:17:53Z",
+  "snapshot_seq": 4648,
+  "snapshot_id": "snap_110b9ffb1921",
+  "generated_at": "2026-12-03T11:14:02Z",
+  "valid_until": "2026-12-03T11:20:02Z",
   "verification": {
-    "nonce": "c74ae2533d8bc33d",
+    "nonce": "27a8381e5fa304e8",
     "echo_required": true,
-    "content_digest": "ce8c5f21316afbdc"
+    "content_digest": "b67d745f56eec56b"
   },
   "coverage": {
     "state": "partial",
@@ -29,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_458f50b08b8a",
-    "generated_at": "2026-12-03T11:11:53Z",
-    "skew_ms": 88,
+    "snapshot_id": "snap_110b9ffb1921",
+    "generated_at": "2026-12-03T11:14:02Z",
+    "skew_ms": 470,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-03T11:11:53.597612Z",
+        "observed_at": "2026-12-03T11:14:02.201531Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-03T11:11:53.664022Z",
+        "observed_at": "2026-12-03T11:14:02.634942Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-03T11:11:53.666791Z",
+        "observed_at": "2026-12-03T11:14:02.641142Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-03T11:11:53.685700Z",
+        "observed_at": "2026-12-03T11:14:02.672379Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -68,7 +68,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-03T11:11:53.597612Z",
+        "observed_at": "2026-12-03T11:14:02.201531Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -86,7 +86,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-03T11:11:53.597612Z",
+        "observed_at": "2026-12-03T11:14:02.201531Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -104,7 +104,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-03T11:11:53.597612Z",
+        "observed_at": "2026-12-03T11:14:02.201531Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -122,7 +122,7 @@
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-03T11:11:53.664022Z",
+        "observed_at": "2026-12-03T11:14:02.634942Z",
         "last_activity_at": "2026-12-03T09:55:55.544000Z",
         "stale": false,
         "confidence": "MEDIUM",
