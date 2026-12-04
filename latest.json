@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 5089,
-  "snapshot_id": "snap_bfc9b815045d",
-  "generated_at": "2026-12-04T03:10:44Z",
-  "valid_until": "2026-12-04T03:16:44Z",
+  "snapshot_seq": 5090,
+  "snapshot_id": "snap_45bd702113ac",
+  "generated_at": "2026-12-04T03:12:53Z",
+  "valid_until": "2026-12-04T03:18:53Z",
   "verification": {
-    "nonce": "2e4423319a898762",
+    "nonce": "30edc8192de2dc9d",
     "echo_required": true,
-    "content_digest": "b74c571fd0ce5850"
+    "content_digest": "c706b8930d2e7f2b"
   },
   "coverage": {
     "state": "partial",
@@ -16,7 +16,7 @@
     "sources_ok": 3,
     "sources_failed": 1,
     "sources_truncated": 0,
-    "session_count": 4,
+    "session_count": 5,
     "reasons": [
       "SOURCE_FAILED"
     ],
@@ -29,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_bfc9b815045d",
-    "generated_at": "2026-12-04T03:10:44Z",
-    "skew_ms": 426,
+    "snapshot_id": "snap_45bd702113ac",
+    "generated_at": "2026-12-04T03:12:53Z",
+    "skew_ms": 345,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-04T03:10:44.119868Z",
+        "observed_at": "2026-12-04T03:12:53.029701Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-04T03:10:44.515613Z",
+        "observed_at": "2026-12-04T03:12:53.347391Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-04T03:10:44.519641Z",
+        "observed_at": "2026-12-04T03:12:53.350741Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-04T03:10:44.546435Z",
+        "observed_at": "2026-12-04T03:12:53.375202Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -68,7 +68,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-04T03:10:44.119868Z",
+        "observed_at": "2026-12-04T03:12:53.029701Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -86,7 +86,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-04T03:10:44.119868Z",
+        "observed_at": "2026-12-04T03:12:53.029701Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -104,7 +104,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-04T03:10:44.119868Z",
+        "observed_at": "2026-12-04T03:12:53.029701Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -122,7 +122,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-04T03:10:44.515613Z",
+        "observed_at": "2026-12-04T03:12:53.347391Z",
         "last_activity_at": "2026-12-04T02:21:38.952000Z",
         "stale": true,
         "confidence": "LOW",
@@ -131,6 +131,24 @@
         "branch_ref": null,
         "head": null,
         "unavailable_reason": "NO_EXECUTION_EVIDENCE"
+      },
+      {
+        "agent_type": "antigravity",
+        "session_ref": "s_73e716958875",
+        "package_id": null,
+        "role": "main",
+        "execution_status": "RUNNING",
+        "last_turn_outcome": "in_progress",
+        "last_turn_at": null,
+        "observed_at": "2026-12-04T03:12:53.350741Z",
+        "last_activity_at": "2026-12-04T03:12:22.325740Z",
+        "stale": false,
+        "confidence": "HIGH",
+        "repo_ref": null,
+        "worktree_ref": null,
+        "branch_ref": null,
+        "head": null,
+        "unavailable_reason": null
       }
     ]
   }
