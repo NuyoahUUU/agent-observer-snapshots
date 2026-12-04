@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 5148,
-  "snapshot_id": "snap_960f07bb1d84",
-  "generated_at": "2026-12-04T05:14:07Z",
-  "valid_until": "2026-12-04T05:20:07Z",
+  "snapshot_seq": 5149,
+  "snapshot_id": "snap_67c63a222c09",
+  "generated_at": "2026-12-04T05:15:15Z",
+  "valid_until": "2026-12-04T05:21:15Z",
   "verification": {
-    "nonce": "4c610858170e2077",
+    "nonce": "3a42fe341379dfbb",
     "echo_required": true,
-    "content_digest": "999908f5768c8d2a"
+    "content_digest": "8b2f92967b9edd5c"
   },
   "coverage": {
     "state": "partial",
@@ -29,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_960f07bb1d84",
-    "generated_at": "2026-12-04T05:14:07Z",
-    "skew_ms": 314,
+    "snapshot_id": "snap_67c63a222c09",
+    "generated_at": "2026-12-04T05:15:15Z",
+    "skew_ms": 289,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-04T05:14:07.860399Z",
+        "observed_at": "2026-12-04T05:15:15.770175Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-04T05:14:08.124811Z",
+        "observed_at": "2026-12-04T05:15:16.013050Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-04T05:14:08.129419Z",
+        "observed_at": "2026-12-04T05:15:16.016004Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-04T05:14:08.174620Z",
+        "observed_at": "2026-12-04T05:15:16.059181Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -68,7 +68,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-04T05:14:07.860399Z",
+        "observed_at": "2026-12-04T05:15:15.770175Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -86,7 +86,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-04T05:14:07.860399Z",
+        "observed_at": "2026-12-04T05:15:15.770175Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -104,7 +104,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "failed",
         "last_turn_at": "2026-12-03T05:53:29Z",
-        "observed_at": "2026-12-04T05:14:07.860399Z",
+        "observed_at": "2026-12-04T05:15:15.770175Z",
         "last_activity_at": "2026-12-03T05:53:29Z",
         "stale": false,
         "confidence": "HIGH",
@@ -119,18 +119,18 @@
         "session_ref": "s_8be7788aa705",
         "package_id": null,
         "role": "main",
-        "execution_status": "IDLE",
+        "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-04T05:14:08.124811Z",
-        "last_activity_at": "2026-12-04T04:05:31.151000Z",
-        "stale": false,
-        "confidence": "MEDIUM",
+        "observed_at": "2026-12-04T05:15:16.013050Z",
+        "last_activity_at": "2026-12-04T05:15:05.094000Z",
+        "stale": true,
+        "confidence": "LOW",
         "repo_ref": null,
         "worktree_ref": null,
         "branch_ref": null,
         "head": null,
-        "unavailable_reason": null
+        "unavailable_reason": "NO_EXECUTION_EVIDENCE"
       },
       {
         "agent_type": "antigravity",
@@ -140,7 +140,7 @@
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-04T05:14:08.129419Z",
+        "observed_at": "2026-12-04T05:15:16.016004Z",
         "last_activity_at": "2026-12-04T03:17:58.377477Z",
         "stale": false,
         "confidence": "MEDIUM",
