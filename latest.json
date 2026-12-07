@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 6837,
-  "snapshot_id": "snap_bf9da5816ddf",
-  "generated_at": "2026-12-07T08:48:50Z",
-  "valid_until": "2026-12-07T08:54:50Z",
+  "snapshot_seq": 6838,
+  "snapshot_id": "snap_7c30eec6ead1",
+  "generated_at": "2026-12-07T08:50:27Z",
+  "valid_until": "2026-12-07T08:56:27Z",
   "verification": {
-    "nonce": "f9b6b5f87887b6c6",
+    "nonce": "794e25a62f7bd0c2",
     "echo_required": true,
-    "content_digest": "52070bc33d3a608f"
+    "content_digest": "367ebf74d2c5e418"
   },
   "coverage": {
     "state": "partial",
@@ -29,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_bf9da5816ddf",
-    "generated_at": "2026-12-07T08:48:50Z",
-    "skew_ms": 267,
+    "snapshot_id": "snap_7c30eec6ead1",
+    "generated_at": "2026-12-07T08:50:27Z",
+    "skew_ms": 255,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-07T08:48:50.940470Z",
+        "observed_at": "2026-12-07T08:50:27.838639Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-07T08:48:51.100700Z",
+        "observed_at": "2026-12-07T08:50:27.996590Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-07T08:48:51.108633Z",
+        "observed_at": "2026-12-07T08:50:28.002336Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-07T08:48:51.207747Z",
+        "observed_at": "2026-12-07T08:50:28.093914Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -65,13 +65,13 @@
         "session_ref": "s_690aba613fc5",
         "package_id": null,
         "role": "main",
-        "execution_status": "RUNNING",
-        "last_turn_outcome": "in_progress",
+        "execution_status": "IDLE",
+        "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-07T08:48:51.108633Z",
-        "last_activity_at": "2026-12-07T08:48:48.039969Z",
+        "observed_at": "2026-12-07T08:50:28.002336Z",
+        "last_activity_at": "2026-12-07T08:50:00.667048Z",
         "stale": false,
-        "confidence": "HIGH",
+        "confidence": "MEDIUM",
         "repo_ref": null,
         "worktree_ref": null,
         "branch_ref": null,
@@ -86,7 +86,7 @@
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-07T08:48:51.108633Z",
+        "observed_at": "2026-12-07T08:50:28.002336Z",
         "last_activity_at": "2026-12-07T08:21:27.637635Z",
         "stale": false,
         "confidence": "MEDIUM",
