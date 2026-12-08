@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 7500,
-  "snapshot_id": "snap_49a842d52beb",
-  "generated_at": "2026-12-08T06:27:19Z",
-  "valid_until": "2026-12-08T06:33:19Z",
+  "snapshot_seq": 7501,
+  "snapshot_id": "snap_535b981aea48",
+  "generated_at": "2026-12-08T06:29:27Z",
+  "valid_until": "2026-12-08T06:35:27Z",
   "verification": {
-    "nonce": "5b35c5e5b378c499",
+    "nonce": "4c6b07ef771b3771",
     "echo_required": true,
-    "content_digest": "ff96b1cbcff5c0bc"
+    "content_digest": "107fc8a27837ec21"
   },
   "coverage": {
     "state": "partial",
@@ -29,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_49a842d52beb",
-    "generated_at": "2026-12-08T06:27:19Z",
-    "skew_ms": 270,
+    "snapshot_id": "snap_535b981aea48",
+    "generated_at": "2026-12-08T06:29:27Z",
+    "skew_ms": 319,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-08T06:27:19.765359Z",
+        "observed_at": "2026-12-08T06:29:27.340661Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-08T06:27:19.922766Z",
+        "observed_at": "2026-12-08T06:29:27.537985Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-08T06:27:19.968573Z",
+        "observed_at": "2026-12-08T06:29:27.609766Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-08T06:27:20.036164Z",
+        "observed_at": "2026-12-08T06:29:27.659818Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -68,7 +68,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-08T06:27:19.922766Z",
+        "observed_at": "2026-12-08T06:29:27.537985Z",
         "last_activity_at": "2026-12-08T06:26:55.105000Z",
         "stale": true,
         "confidence": "LOW",
@@ -80,14 +80,14 @@
       },
       {
         "agent_type": "antigravity",
-        "session_ref": "s_a9dbfc14e968",
+        "session_ref": "s_31cddd94f148",
         "package_id": null,
         "role": "main",
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-08T06:27:19.968573Z",
-        "last_activity_at": "2026-12-08T06:27:04.694151Z",
+        "observed_at": "2026-12-08T06:29:27.609766Z",
+        "last_activity_at": "2026-12-08T06:29:17.088641Z",
         "stale": false,
         "confidence": "MEDIUM",
         "repo_ref": null,
@@ -98,14 +98,14 @@
       },
       {
         "agent_type": "antigravity",
-        "session_ref": "s_31cddd94f148",
+        "session_ref": "s_a9dbfc14e968",
         "package_id": null,
         "role": "main",
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-08T06:27:19.968573Z",
-        "last_activity_at": "2026-12-08T02:58:48.142423Z",
+        "observed_at": "2026-12-08T06:29:27.609766Z",
+        "last_activity_at": "2026-12-08T06:27:04.694151Z",
         "stale": false,
         "confidence": "MEDIUM",
         "repo_ref": null,
@@ -122,7 +122,7 @@
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-08T06:27:19.968573Z",
+        "observed_at": "2026-12-08T06:29:27.609766Z",
         "last_activity_at": "2026-12-08T02:34:30.128735Z",
         "stale": false,
         "confidence": "MEDIUM",
@@ -140,7 +140,7 @@
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-08T06:27:19.968573Z",
+        "observed_at": "2026-12-08T06:29:27.609766Z",
         "last_activity_at": "2026-12-08T02:22:13.397370Z",
         "stale": false,
         "confidence": "MEDIUM",
