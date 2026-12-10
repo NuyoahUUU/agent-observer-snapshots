@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 8877,
-  "snapshot_id": "snap_1df5f6b2d8ff",
-  "generated_at": "2026-12-10T06:24:40Z",
-  "valid_until": "2026-12-10T06:30:40Z",
+  "snapshot_seq": 8878,
+  "snapshot_id": "snap_6a4f6f6e8fc0",
+  "generated_at": "2026-12-10T06:26:47Z",
+  "valid_until": "2026-12-10T06:32:47Z",
   "verification": {
-    "nonce": "4900f4839bcbb81f",
+    "nonce": "49e393e5aeb076c1",
     "echo_required": true,
-    "content_digest": "dae229c339411b43"
+    "content_digest": "7fbfde1fdc4df75f"
   },
   "coverage": {
     "state": "partial",
@@ -29,47 +29,47 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_1df5f6b2d8ff",
-    "generated_at": "2026-12-10T06:24:40Z",
-    "skew_ms": 217,
+    "snapshot_id": "snap_6a4f6f6e8fc0",
+    "generated_at": "2026-12-10T06:26:47Z",
+    "skew_ms": 258,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-10T06:24:40.062009Z",
+        "observed_at": "2026-12-10T06:26:47.523924Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-10T06:24:40.198455Z",
+        "observed_at": "2026-12-10T06:26:47.674979Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-10T06:24:40.240556Z",
+        "observed_at": "2026-12-10T06:26:47.721276Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-10T06:24:40.279018Z",
+        "observed_at": "2026-12-10T06:26:47.782437Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
     "sessions": [
       {
         "agent_type": "workbuddy",
-        "session_ref": "s_c5ec0b0a465f",
+        "session_ref": "s_fc10333f5d90",
         "package_id": null,
         "role": "main",
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-10T06:24:40.198455Z",
-        "last_activity_at": "2026-12-10T06:23:45.933000Z",
+        "observed_at": "2026-12-10T06:26:47.674979Z",
+        "last_activity_at": "2026-12-10T06:25:07.994000Z",
         "stale": true,
         "confidence": "LOW",
         "repo_ref": null,
@@ -80,14 +80,14 @@
       },
       {
         "agent_type": "workbuddy",
-        "session_ref": "s_fc10333f5d90",
+        "session_ref": "s_c5ec0b0a465f",
         "package_id": null,
         "role": "main",
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-10T06:24:40.198455Z",
-        "last_activity_at": "2026-12-10T06:18:47.298000Z",
+        "observed_at": "2026-12-10T06:26:47.674979Z",
+        "last_activity_at": "2026-12-10T06:23:45.933000Z",
         "stale": true,
         "confidence": "LOW",
         "repo_ref": null,
@@ -104,7 +104,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-10T06:24:40.198455Z",
+        "observed_at": "2026-12-10T06:26:47.674979Z",
         "last_activity_at": "2026-12-10T06:18:02.958000Z",
         "stale": true,
         "confidence": "LOW",
@@ -122,7 +122,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-10T06:24:40.198455Z",
+        "observed_at": "2026-12-10T06:26:47.674979Z",
         "last_activity_at": "2026-12-10T02:57:40.277000Z",
         "stale": true,
         "confidence": "LOW",
@@ -140,7 +140,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-10T06:24:40.198455Z",
+        "observed_at": "2026-12-10T06:26:47.674979Z",
         "last_activity_at": "2026-12-10T02:48:21.131000Z",
         "stale": true,
         "confidence": "LOW",
