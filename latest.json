@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 9572,
-  "snapshot_id": "snap_e15d55b982e4",
-  "generated_at": "2026-12-11T06:22:40Z",
-  "valid_until": "2026-12-11T06:28:40Z",
+  "snapshot_seq": 9573,
+  "snapshot_id": "snap_5885d04e8fe6",
+  "generated_at": "2026-12-11T06:24:48Z",
+  "valid_until": "2026-12-11T06:30:48Z",
   "verification": {
-    "nonce": "9adf8a6778aeead5",
+    "nonce": "7029da21c775dbe9",
     "echo_required": true,
-    "content_digest": "b16993cbae9e78ec"
+    "content_digest": "96cf71cee6f3387d"
   },
   "coverage": {
     "state": "partial",
@@ -16,7 +16,7 @@
     "sources_ok": 3,
     "sources_failed": 1,
     "sources_truncated": 0,
-    "session_count": 4,
+    "session_count": 5,
     "reasons": [
       "SOURCE_FAILED"
     ],
@@ -29,37 +29,55 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_e15d55b982e4",
-    "generated_at": "2026-12-11T06:22:40Z",
-    "skew_ms": 254,
+    "snapshot_id": "snap_5885d04e8fe6",
+    "generated_at": "2026-12-11T06:24:48Z",
+    "skew_ms": 217,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-11T06:22:40.992753Z",
+        "observed_at": "2026-12-11T06:24:48.424835Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-11T06:22:41.151869Z",
+        "observed_at": "2026-12-11T06:24:48.573329Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-11T06:22:41.202936Z",
+        "observed_at": "2026-12-11T06:24:48.607885Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-11T06:22:41.247496Z",
+        "observed_at": "2026-12-11T06:24:48.642788Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
     "sessions": [
+      {
+        "agent_type": "workbuddy",
+        "session_ref": "s_ec1c9777f77a",
+        "package_id": null,
+        "role": "main",
+        "execution_status": "UNKNOWN",
+        "last_turn_outcome": "unknown",
+        "last_turn_at": null,
+        "observed_at": "2026-12-11T06:24:48.573329Z",
+        "last_activity_at": "2026-12-11T06:24:29.378000Z",
+        "stale": true,
+        "confidence": "LOW",
+        "repo_ref": null,
+        "worktree_ref": null,
+        "branch_ref": null,
+        "head": null,
+        "unavailable_reason": "BINDING_UNVERIFIED"
+      },
       {
         "agent_type": "workbuddy",
         "session_ref": "s_c5ec0b0a465f",
@@ -68,7 +86,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-11T06:22:41.151869Z",
+        "observed_at": "2026-12-11T06:24:48.573329Z",
         "last_activity_at": "2026-12-11T06:07:05.472000Z",
         "stale": true,
         "confidence": "LOW",
@@ -86,7 +104,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-11T06:22:41.151869Z",
+        "observed_at": "2026-12-11T06:24:48.573329Z",
         "last_activity_at": "2026-12-11T06:00:42.573000Z",
         "stale": true,
         "confidence": "LOW",
@@ -104,7 +122,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-11T06:22:41.151869Z",
+        "observed_at": "2026-12-11T06:24:48.573329Z",
         "last_activity_at": "2026-12-11T05:15:15.636000Z",
         "stale": true,
         "confidence": "LOW",
@@ -122,7 +140,7 @@
         "execution_status": "UNKNOWN",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-11T06:22:41.151869Z",
+        "observed_at": "2026-12-11T06:24:48.573329Z",
         "last_activity_at": "2026-12-11T02:47:16.239000Z",
         "stale": true,
         "confidence": "LOW",
