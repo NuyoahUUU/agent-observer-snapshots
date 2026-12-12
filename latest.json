@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 10278,
-  "snapshot_id": "snap_44c565506979",
-  "generated_at": "2026-12-12T12:36:31Z",
-  "valid_until": "2026-12-12T12:42:31Z",
+  "snapshot_seq": 10279,
+  "snapshot_id": "snap_290d533d88f5",
+  "generated_at": "2026-12-12T12:38:41Z",
+  "valid_until": "2026-12-12T12:44:41Z",
   "verification": {
-    "nonce": "050d3a3acfbaa665",
+    "nonce": "ec27b35a11ad8ebf",
     "echo_required": true,
-    "content_digest": "994ef78efc6a8c43"
+    "content_digest": "86cc0aeecf110700"
   },
   "coverage": {
     "state": "unknown",
@@ -30,33 +30,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_44c565506979",
-    "generated_at": "2026-12-12T12:36:31Z",
-    "skew_ms": 44,
+    "snapshot_id": "snap_290d533d88f5",
+    "generated_at": "2026-12-12T12:38:41Z",
+    "skew_ms": 199,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-12T12:36:31.456990Z",
+        "observed_at": "2026-12-12T12:38:41.798517Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-12T12:36:31.469535Z",
+        "observed_at": "2026-12-12T12:38:41.943580Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-12T12:36:31.472546Z",
+        "observed_at": "2026-12-12T12:38:41.951053Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-12T12:36:31.501201Z",
+        "observed_at": "2026-12-12T12:38:41.998113Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
