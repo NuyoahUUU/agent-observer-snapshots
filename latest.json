@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 11036,
-  "snapshot_id": "snap_02dbc0ed0a9a",
-  "generated_at": "2026-12-14T08:06:10Z",
-  "valid_until": "2026-12-14T08:12:10Z",
+  "snapshot_seq": 11037,
+  "snapshot_id": "snap_9e88518b8299",
+  "generated_at": "2026-12-14T08:07:29Z",
+  "valid_until": "2026-12-14T08:13:29Z",
   "verification": {
-    "nonce": "4a327fcfb8d75820",
+    "nonce": "06f28d7febd0a6b5",
     "echo_required": true,
-    "content_digest": "197967470e4ebf29"
+    "content_digest": "01e01ba4f4cdf221"
   },
   "coverage": {
     "state": "partial",
@@ -16,7 +16,7 @@
     "sources_ok": 3,
     "sources_failed": 1,
     "sources_truncated": 0,
-    "session_count": 5,
+    "session_count": 2,
     "reasons": [
       "SOURCE_FAILED"
     ],
@@ -29,55 +29,37 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_02dbc0ed0a9a",
-    "generated_at": "2026-12-14T08:06:10Z",
-    "skew_ms": 256,
+    "snapshot_id": "snap_9e88518b8299",
+    "generated_at": "2026-12-14T08:07:29Z",
+    "skew_ms": 284,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-14T08:06:10.428347Z",
+        "observed_at": "2026-12-14T08:07:29.426585Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-14T08:06:10.579816Z",
+        "observed_at": "2026-12-14T08:07:29.617042Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-14T08:06:10.586176Z",
+        "observed_at": "2026-12-14T08:07:29.624449Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-14T08:06:10.685180Z",
+        "observed_at": "2026-12-14T08:07:29.710678Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
     "sessions": [
-      {
-        "agent_type": "antigravity",
-        "session_ref": "s_67b701164502",
-        "package_id": null,
-        "role": "main",
-        "execution_status": "IDLE",
-        "last_turn_outcome": "unknown",
-        "last_turn_at": null,
-        "observed_at": "2026-12-14T08:06:10.586176Z",
-        "last_activity_at": "2026-12-14T07:51:32.913837Z",
-        "stale": false,
-        "confidence": "MEDIUM",
-        "repo_ref": null,
-        "worktree_ref": null,
-        "branch_ref": null,
-        "head": null,
-        "unavailable_reason": null
-      },
       {
         "agent_type": "antigravity",
         "session_ref": "s_b046e5484e5b",
@@ -86,7 +68,7 @@
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-14T08:06:10.586176Z",
+        "observed_at": "2026-12-14T08:07:29.624449Z",
         "last_activity_at": "2026-12-14T07:44:39.914872Z",
         "stale": false,
         "confidence": "MEDIUM",
@@ -104,44 +86,8 @@
         "execution_status": "IDLE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-14T08:06:10.586176Z",
+        "observed_at": "2026-12-14T08:07:29.624449Z",
         "last_activity_at": "2026-12-14T07:38:05.757128Z",
-        "stale": false,
-        "confidence": "MEDIUM",
-        "repo_ref": null,
-        "worktree_ref": null,
-        "branch_ref": null,
-        "head": null,
-        "unavailable_reason": null
-      },
-      {
-        "agent_type": "antigravity",
-        "session_ref": "s_4e32929204e6",
-        "package_id": null,
-        "role": "main",
-        "execution_status": "IDLE",
-        "last_turn_outcome": "unknown",
-        "last_turn_at": null,
-        "observed_at": "2026-12-14T08:06:10.586176Z",
-        "last_activity_at": "2026-12-14T07:31:17.071483Z",
-        "stale": false,
-        "confidence": "MEDIUM",
-        "repo_ref": null,
-        "worktree_ref": null,
-        "branch_ref": null,
-        "head": null,
-        "unavailable_reason": null
-      },
-      {
-        "agent_type": "antigravity",
-        "session_ref": "s_334db37f0a8d",
-        "package_id": null,
-        "role": "main",
-        "execution_status": "IDLE",
-        "last_turn_outcome": "unknown",
-        "last_turn_at": null,
-        "observed_at": "2026-12-14T08:06:10.586176Z",
-        "last_activity_at": "2026-12-14T07:24:52.751513Z",
         "stale": false,
         "confidence": "MEDIUM",
         "repo_ref": null,
