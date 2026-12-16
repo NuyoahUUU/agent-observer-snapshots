@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12192,
-  "snapshot_id": "snap_4c10054aff21",
-  "generated_at": "2026-12-16T06:41:30Z",
-  "valid_until": "2026-12-16T06:47:30Z",
+  "snapshot_seq": 12193,
+  "snapshot_id": "snap_3f1584242256",
+  "generated_at": "2026-12-16T06:43:52Z",
+  "valid_until": "2026-12-16T06:49:52Z",
   "verification": {
-    "nonce": "6039b6585f3afe3d",
+    "nonce": "7940bedfc15a6638",
     "echo_required": true,
-    "content_digest": "3ad766726b942eb0"
+    "content_digest": "1ab20f78cbae4bc5"
   },
   "coverage": {
     "state": "partial",
@@ -29,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_4c10054aff21",
-    "generated_at": "2026-12-16T06:41:30Z",
-    "skew_ms": 230,
+    "snapshot_id": "snap_3f1584242256",
+    "generated_at": "2026-12-16T06:43:52Z",
+    "skew_ms": 204,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-16T06:41:30.151791Z",
+        "observed_at": "2026-12-16T06:43:52.946850Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-16T06:41:30.309334Z",
+        "observed_at": "2026-12-16T06:43:53.098239Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-16T06:41:30.316581Z",
+        "observed_at": "2026-12-16T06:43:53.103613Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-16T06:41:30.382180Z",
+        "observed_at": "2026-12-16T06:43:53.151530Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -68,8 +68,8 @@
         "execution_status": "RUNNING",
         "last_turn_outcome": "in_progress",
         "last_turn_at": null,
-        "observed_at": "2026-12-16T06:41:30.316581Z",
-        "last_activity_at": "2026-12-16T06:41:20.396040Z",
+        "observed_at": "2026-12-16T06:43:53.103613Z",
+        "last_activity_at": "2026-12-16T06:43:12.266363Z",
         "stale": false,
         "confidence": "HIGH",
         "repo_ref": null,
