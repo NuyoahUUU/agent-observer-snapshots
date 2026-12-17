@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12690,
-  "snapshot_id": "snap_08a55dd3c4ba",
-  "generated_at": "2026-12-17T10:47:19Z",
-  "valid_until": "2026-12-17T10:53:19Z",
+  "snapshot_seq": 12691,
+  "snapshot_id": "snap_f24319af530c",
+  "generated_at": "2026-12-17T11:02:52Z",
+  "valid_until": "2026-12-17T11:08:52Z",
   "verification": {
-    "nonce": "7192410461947961",
+    "nonce": "1ab47685199bb248",
     "echo_required": true,
-    "content_digest": "c0e9fde8602a73d0"
+    "content_digest": "107c22dbe2cd98bb"
   },
   "coverage": {
     "state": "unknown",
@@ -19,6 +19,7 @@
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
+      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -30,33 +31,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_08a55dd3c4ba",
-    "generated_at": "2026-12-17T10:47:19Z",
-    "skew_ms": 244,
-    "degraded": false,
+    "snapshot_id": "snap_f24319af530c",
+    "generated_at": "2026-12-17T11:02:52Z",
+    "skew_ms": 265,
+    "degraded": true,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-17T10:47:19.040416Z",
+        "observed_at": "2026-12-17T11:02:52.880747Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-17T10:47:19.214524Z",
+        "observed_at": "2026-12-17T11:02:53.073135Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-17T10:47:19.222984Z",
+        "observed_at": "2026-12-17T11:02:53.087644Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-17T10:47:19.284512Z",
+        "observed_at": "2026-12-17T11:02:53.146656Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
