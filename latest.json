@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12754,
-  "snapshot_id": "snap_84c26a4dd075",
-  "generated_at": "2026-12-17T23:46:15Z",
-  "valid_until": "2026-12-17T23:52:15Z",
+  "snapshot_seq": 12755,
+  "snapshot_id": "snap_b0bb2b5e6eb8",
+  "generated_at": "2026-12-17T23:46:50Z",
+  "valid_until": "2026-12-17T23:52:50Z",
   "verification": {
-    "nonce": "409c574b91855208",
+    "nonce": "56be743f8ed07e97",
     "echo_required": true,
-    "content_digest": "ac806a63d82a1ad4"
+    "content_digest": "6c238f5cebd2f97e"
   },
   "coverage": {
     "state": "unknown",
@@ -19,7 +19,6 @@
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
-      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -31,33 +30,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_84c26a4dd075",
-    "generated_at": "2026-12-17T23:46:15Z",
-    "skew_ms": 262,
-    "degraded": true,
+    "snapshot_id": "snap_b0bb2b5e6eb8",
+    "generated_at": "2026-12-17T23:46:50Z",
+    "skew_ms": 180,
+    "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-17T23:46:15.081326Z",
+        "observed_at": "2026-12-17T23:46:50.951411Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-17T23:46:15.265838Z",
+        "observed_at": "2026-12-17T23:46:51.087458Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-17T23:46:15.273770Z",
+        "observed_at": "2026-12-17T23:46:51.092463Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-17T23:46:15.343366Z",
+        "observed_at": "2026-12-17T23:46:51.131618Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
