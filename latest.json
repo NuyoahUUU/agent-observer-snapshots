@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12673,
-  "snapshot_id": "snap_b9f736172b58",
-  "generated_at": "2026-12-17T09:46:27Z",
-  "valid_until": "2026-12-17T09:52:27Z",
+  "snapshot_seq": 12674,
+  "snapshot_id": "snap_cfd10dcaba7f",
+  "generated_at": "2026-12-17T09:47:02Z",
+  "valid_until": "2026-12-17T09:53:02Z",
   "verification": {
-    "nonce": "12b575396618b640",
+    "nonce": "d2940af00f1b3815",
     "echo_required": true,
-    "content_digest": "423bf001b1a569b6"
+    "content_digest": "3680ec6fe41df03a"
   },
   "coverage": {
     "state": "unknown",
@@ -19,7 +19,6 @@
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
-      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -31,33 +30,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_b9f736172b58",
-    "generated_at": "2026-12-17T09:46:27Z",
-    "skew_ms": 198,
-    "degraded": true,
+    "snapshot_id": "snap_cfd10dcaba7f",
+    "generated_at": "2026-12-17T09:47:02Z",
+    "skew_ms": 207,
+    "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-17T09:46:27.007629Z",
+        "observed_at": "2026-12-17T09:47:02.968398Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-17T09:46:27.157835Z",
+        "observed_at": "2026-12-17T09:47:03.122606Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-17T09:46:27.164594Z",
+        "observed_at": "2026-12-17T09:47:03.129313Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-17T09:46:27.205738Z",
+        "observed_at": "2026-12-17T09:47:03.175776Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
