@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12703,
-  "snapshot_id": "snap_943f62c6a6f5",
-  "generated_at": "2026-12-17T14:21:31Z",
-  "valid_until": "2026-12-17T14:27:31Z",
+  "snapshot_seq": 12704,
+  "snapshot_id": "snap_b4c196efa30f",
+  "generated_at": "2026-12-17T14:22:10Z",
+  "valid_until": "2026-12-17T14:28:10Z",
   "verification": {
-    "nonce": "3581959ee005cada",
+    "nonce": "63d7cc81455493ff",
     "echo_required": true,
-    "content_digest": "f5939e3d974121e9"
+    "content_digest": "5ac5fbfdeb73190f"
   },
   "coverage": {
     "state": "unknown",
@@ -19,7 +19,6 @@
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
-      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -31,33 +30,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_943f62c6a6f5",
-    "generated_at": "2026-12-17T14:21:31Z",
-    "skew_ms": 266,
-    "degraded": true,
+    "snapshot_id": "snap_b4c196efa30f",
+    "generated_at": "2026-12-17T14:22:10Z",
+    "skew_ms": 252,
+    "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-17T14:21:31.846852Z",
+        "observed_at": "2026-12-17T14:22:10.388214Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-17T14:21:32.033803Z",
+        "observed_at": "2026-12-17T14:22:10.561001Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-17T14:21:32.042927Z",
+        "observed_at": "2026-12-17T14:22:10.570746Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-17T14:21:32.113312Z",
+        "observed_at": "2026-12-17T14:22:10.640433Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
