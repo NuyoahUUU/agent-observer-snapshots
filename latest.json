@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12710,
-  "snapshot_id": "snap_3a74f5e67664",
-  "generated_at": "2026-12-17T15:51:45Z",
-  "valid_until": "2026-12-17T15:57:45Z",
+  "snapshot_seq": 12711,
+  "snapshot_id": "snap_e0c9eb96fd3c",
+  "generated_at": "2026-12-17T16:07:19Z",
+  "valid_until": "2026-12-17T16:13:19Z",
   "verification": {
-    "nonce": "10f69ff05aad496f",
+    "nonce": "056c037f5aee94b4",
     "echo_required": true,
-    "content_digest": "6de85be4a1d045d8"
+    "content_digest": "aa5ba4e7bdbd4bef"
   },
   "coverage": {
     "state": "unknown",
@@ -19,6 +19,7 @@
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
+      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -30,33 +31,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_3a74f5e67664",
-    "generated_at": "2026-12-17T15:51:45Z",
-    "skew_ms": 55,
-    "degraded": false,
+    "snapshot_id": "snap_e0c9eb96fd3c",
+    "generated_at": "2026-12-17T16:07:19Z",
+    "skew_ms": 246,
+    "degraded": true,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-17T15:51:45.386858Z",
+        "observed_at": "2026-12-17T16:07:19.176903Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-17T15:51:45.398829Z",
+        "observed_at": "2026-12-17T16:07:19.353206Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-17T15:51:45.402748Z",
+        "observed_at": "2026-12-17T16:07:19.361383Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-17T15:51:45.442143Z",
+        "observed_at": "2026-12-17T16:07:19.423557Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
