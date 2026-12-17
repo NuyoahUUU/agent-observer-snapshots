@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12742,
-  "snapshot_id": "snap_7e37e803b59b",
-  "generated_at": "2026-12-17T21:28:08Z",
-  "valid_until": "2026-12-17T21:34:08Z",
+  "snapshot_seq": 12743,
+  "snapshot_id": "snap_e2fc74bba000",
+  "generated_at": "2026-12-17T21:45:12Z",
+  "valid_until": "2026-12-17T21:51:12Z",
   "verification": {
-    "nonce": "fabf697c1eb8f50a",
+    "nonce": "80a0c593c72367f6",
     "echo_required": true,
-    "content_digest": "f1b0daa4b8c03ffb"
+    "content_digest": "b2ec11820de19842"
   },
   "coverage": {
     "state": "unknown",
@@ -19,6 +19,7 @@
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
+      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -30,33 +31,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_7e37e803b59b",
-    "generated_at": "2026-12-17T21:28:08Z",
-    "skew_ms": 70,
-    "degraded": false,
+    "snapshot_id": "snap_e2fc74bba000",
+    "generated_at": "2026-12-17T21:45:12Z",
+    "skew_ms": 281,
+    "degraded": true,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-17T21:28:08.048850Z",
+        "observed_at": "2026-12-17T21:45:12.846124Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-17T21:28:08.067051Z",
+        "observed_at": "2026-12-17T21:45:13.028821Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-17T21:28:08.070329Z",
+        "observed_at": "2026-12-17T21:45:13.036804Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-17T21:28:08.119589Z",
+        "observed_at": "2026-12-17T21:45:13.127388Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
