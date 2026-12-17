@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 12728,
-  "snapshot_id": "snap_393ecfc22184",
-  "generated_at": "2026-12-17T21:00:06Z",
-  "valid_until": "2026-12-17T21:06:06Z",
+  "snapshot_seq": 12729,
+  "snapshot_id": "snap_38b9cb777aee",
+  "generated_at": "2026-12-17T21:00:43Z",
+  "valid_until": "2026-12-17T21:06:43Z",
   "verification": {
-    "nonce": "8cf96ec0667856c3",
+    "nonce": "ea6e67a830a080e0",
     "echo_required": true,
-    "content_digest": "0b899e99eb198196"
+    "content_digest": "5df5d5d27dee93d0"
   },
   "coverage": {
     "state": "unknown",
@@ -19,7 +19,6 @@
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
-      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -31,33 +30,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_393ecfc22184",
-    "generated_at": "2026-12-17T21:00:06Z",
-    "skew_ms": 191,
-    "degraded": true,
+    "snapshot_id": "snap_38b9cb777aee",
+    "generated_at": "2026-12-17T21:00:43Z",
+    "skew_ms": 35,
+    "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-17T21:00:06.824372Z",
+        "observed_at": "2026-12-17T21:00:43.995691Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-17T21:00:06.962428Z",
+        "observed_at": "2026-12-17T21:00:44.006005Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-17T21:00:06.968349Z",
+        "observed_at": "2026-12-17T21:00:44.008492Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-17T21:00:07.015526Z",
+        "observed_at": "2026-12-17T21:00:44.031190Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
