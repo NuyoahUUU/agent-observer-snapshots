@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 14109,
-  "snapshot_id": "snap_88b4ee349841",
-  "generated_at": "2026-12-20T08:36:33Z",
-  "valid_until": "2026-12-20T08:42:33Z",
+  "snapshot_seq": 14110,
+  "snapshot_id": "snap_e13e5c196320",
+  "generated_at": "2026-12-20T08:39:16Z",
+  "valid_until": "2026-12-20T08:45:16Z",
   "verification": {
-    "nonce": "66931534b4d18a2e",
+    "nonce": "4ceb05bb78190147",
     "echo_required": true,
-    "content_digest": "4490d9177fd864ee"
+    "content_digest": "3defd4bb0bb156d0"
   },
   "coverage": {
     "state": "unknown",
@@ -15,12 +15,10 @@
     "sources_total": 4,
     "sources_ok": 2,
     "sources_failed": 2,
-    "sources_truncated": 1,
+    "sources_truncated": 0,
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
-      "SOURCE_TRUNCATED",
-      "COVERAGE_LIMITED",
       "BUDGET_EXHAUSTED",
       "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
@@ -34,33 +32,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_88b4ee349841",
-    "generated_at": "2026-12-20T08:36:33Z",
-    "skew_ms": 14759,
+    "snapshot_id": "snap_e13e5c196320",
+    "generated_at": "2026-12-20T08:39:16Z",
+    "skew_ms": 9216,
     "degraded": true,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-20T08:36:33.246973Z",
+        "observed_at": "2026-12-20T08:39:16.588227Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-20T08:36:34.813942Z",
+        "observed_at": "2026-12-20T08:39:17.765219Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": false,
-        "observed_at": "2026-12-20T08:36:35.781049Z",
+        "observed_at": "2026-12-20T08:39:17.818555Z",
         "unavailable_reason": "BUDGET_EXHAUSTED"
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-20T08:36:48.006259Z",
+        "observed_at": "2026-12-20T08:39:25.805157Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
