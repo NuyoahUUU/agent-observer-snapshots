@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 14111,
-  "snapshot_id": "snap_89679f1cb150",
-  "generated_at": "2026-12-20T08:40:58Z",
-  "valid_until": "2026-12-20T08:46:58Z",
+  "snapshot_seq": 14112,
+  "snapshot_id": "snap_78f28284e390",
+  "generated_at": "2026-12-20T08:42:27Z",
+  "valid_until": "2026-12-20T08:48:27Z",
   "verification": {
-    "nonce": "24d3bc9cedf05c1a",
+    "nonce": "20db80144d85fa1e",
     "echo_required": true,
-    "content_digest": "71d9137a52e18148"
+    "content_digest": "fda6f52ef287359c"
   },
   "coverage": {
     "state": "unknown",
@@ -15,10 +15,13 @@
     "sources_total": 4,
     "sources_ok": 3,
     "sources_failed": 1,
-    "sources_truncated": 0,
+    "sources_truncated": 1,
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
+      "SOURCE_TRUNCATED",
+      "COVERAGE_LIMITED",
+      "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
@@ -30,33 +33,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_89679f1cb150",
-    "generated_at": "2026-12-20T08:40:58Z",
-    "skew_ms": 2044,
-    "degraded": false,
+    "snapshot_id": "snap_78f28284e390",
+    "generated_at": "2026-12-20T08:42:27Z",
+    "skew_ms": 3028,
+    "degraded": true,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-20T08:40:58.452385Z",
+        "observed_at": "2026-12-20T08:42:27.780813Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-20T08:40:59.060723Z",
+        "observed_at": "2026-12-20T08:42:29.524930Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-20T08:40:59.105651Z",
+        "observed_at": "2026-12-20T08:42:29.577881Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-20T08:41:00.497303Z",
+        "observed_at": "2026-12-20T08:42:30.808958Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
