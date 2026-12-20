@@ -1,24 +1,26 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 14063,
-  "snapshot_id": "snap_1deee7ce8cbe",
-  "generated_at": "2026-12-20T07:06:28Z",
-  "valid_until": "2026-12-20T07:12:28Z",
+  "snapshot_seq": 14064,
+  "snapshot_id": "snap_d579efec9e1d",
+  "generated_at": "2026-12-20T07:11:27Z",
+  "valid_until": "2026-12-20T07:17:27Z",
   "verification": {
-    "nonce": "3993e25fd066e6ca",
+    "nonce": "4734679d03b12ecf",
     "echo_required": true,
-    "content_digest": "0694f18890005991"
+    "content_digest": "a1a1061174c370a0"
   },
   "coverage": {
     "state": "unknown",
     "cloud_verifiable": false,
     "sources_total": 4,
-    "sources_ok": 0,
-    "sources_failed": 4,
-    "sources_truncated": 0,
+    "sources_ok": 2,
+    "sources_failed": 2,
+    "sources_truncated": 1,
     "session_count": 0,
     "reasons": [
       "SOURCE_FAILED",
+      "SOURCE_TRUNCATED",
+      "COVERAGE_LIMITED",
       "BUDGET_EXHAUSTED",
       "SNAPSHOT_DEGRADED",
       "NO_SESSIONS"
@@ -32,33 +34,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_1deee7ce8cbe",
-    "generated_at": "2026-12-20T07:06:28Z",
-    "skew_ms": 39260,
+    "snapshot_id": "snap_d579efec9e1d",
+    "generated_at": "2026-12-20T07:11:27Z",
+    "skew_ms": 7688,
     "degraded": true,
     "sources": [
       {
         "name": "codex",
-        "ok": false,
-        "observed_at": "2026-12-20T07:06:31.471052Z",
-        "unavailable_reason": "BUDGET_EXHAUSTED"
+        "ok": true,
+        "observed_at": "2026-12-20T07:11:27.339630Z",
+        "unavailable_reason": null
       },
       {
         "name": "workbuddy",
-        "ok": false,
-        "observed_at": "2026-12-20T07:06:41.608585Z",
-        "unavailable_reason": "BUDGET_EXHAUSTED"
+        "ok": true,
+        "observed_at": "2026-12-20T07:11:29.180583Z",
+        "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": false,
-        "observed_at": "2026-12-20T07:06:48.866611Z",
+        "observed_at": "2026-12-20T07:11:29.773245Z",
         "unavailable_reason": "BUDGET_EXHAUSTED"
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-20T07:07:10.731459Z",
+        "observed_at": "2026-12-20T07:11:35.028590Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
