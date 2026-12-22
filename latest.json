@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 14685,
-  "snapshot_id": "snap_1719e8e83912",
-  "generated_at": "2026-12-22T00:27:35Z",
-  "valid_until": "2026-12-22T00:33:35Z",
+  "snapshot_seq": 14686,
+  "snapshot_id": "snap_b7d1682d586d",
+  "generated_at": "2026-12-22T00:29:49Z",
+  "valid_until": "2026-12-22T00:35:49Z",
   "verification": {
-    "nonce": "8673676bb9b73791",
+    "nonce": "e7a726630dd21b28",
     "echo_required": true,
-    "content_digest": "f2d79e4aae9620ad"
+    "content_digest": "0f22c2fd8f752f9a"
   },
   "coverage": {
     "state": "partial",
@@ -29,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_1719e8e83912",
-    "generated_at": "2026-12-22T00:27:35Z",
-    "skew_ms": 48,
+    "snapshot_id": "snap_b7d1682d586d",
+    "generated_at": "2026-12-22T00:29:49Z",
+    "skew_ms": 156,
     "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-22T00:27:35.465041Z",
+        "observed_at": "2026-12-22T00:29:49.758090Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-22T00:27:35.476331Z",
+        "observed_at": "2026-12-22T00:29:49.857210Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-22T00:27:35.479623Z",
+        "observed_at": "2026-12-22T00:29:49.864082Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-22T00:27:35.514004Z",
+        "observed_at": "2026-12-22T00:29:49.914951Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -68,7 +68,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "unknown",
         "last_turn_at": null,
-        "observed_at": "2026-12-22T00:27:35.479623Z",
+        "observed_at": "2026-12-22T00:29:49.864082Z",
         "last_activity_at": "2026-12-21T09:00:31.635075Z",
         "stale": true,
         "confidence": "HIGH",
