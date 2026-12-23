@@ -1,13 +1,13 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 15562,
-  "snapshot_id": "snap_fe4f5ecb5f6b",
-  "generated_at": "2026-12-23T13:23:27Z",
-  "valid_until": "2026-12-23T13:29:27Z",
+  "snapshot_seq": 15563,
+  "snapshot_id": "snap_5ee7fdad110c",
+  "generated_at": "2026-12-23T13:25:28Z",
+  "valid_until": "2026-12-23T13:31:28Z",
   "verification": {
-    "nonce": "12882b8cdb9e8cbd",
+    "nonce": "0e09cb80a48236d6",
     "echo_required": true,
-    "content_digest": "293632834bac915d"
+    "content_digest": "7cec3abff69b23f8"
   },
   "coverage": {
     "state": "partial",
@@ -18,8 +18,7 @@
     "sources_truncated": 0,
     "session_count": 1,
     "reasons": [
-      "SOURCE_FAILED",
-      "SNAPSHOT_DEGRADED"
+      "SOURCE_FAILED"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
   },
@@ -30,33 +29,33 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_fe4f5ecb5f6b",
-    "generated_at": "2026-12-23T13:23:27Z",
-    "skew_ms": 211,
-    "degraded": true,
+    "snapshot_id": "snap_5ee7fdad110c",
+    "generated_at": "2026-12-23T13:25:28Z",
+    "skew_ms": 265,
+    "degraded": false,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-23T13:23:27.494418Z",
+        "observed_at": "2026-12-23T13:25:28.290462Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-23T13:23:27.663367Z",
+        "observed_at": "2026-12-23T13:25:28.490668Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
         "ok": true,
-        "observed_at": "2026-12-23T13:23:27.669053Z",
+        "observed_at": "2026-12-23T13:25:28.496452Z",
         "unavailable_reason": null
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-23T13:23:27.706411Z",
+        "observed_at": "2026-12-23T13:25:28.555536Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
@@ -69,7 +68,7 @@
         "execution_status": "OFFLINE",
         "last_turn_outcome": "completed",
         "last_turn_at": "2026-12-23T02:21:52Z",
-        "observed_at": "2026-12-23T13:23:27.494418Z",
+        "observed_at": "2026-12-23T13:25:28.290462Z",
         "last_activity_at": "2026-12-23T05:45:51Z",
         "stale": false,
         "confidence": "HIGH",
