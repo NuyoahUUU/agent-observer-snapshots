@@ -1,24 +1,29 @@
 {
   "envelope_version": "1",
-  "snapshot_seq": 15836,
-  "snapshot_id": "snap_4dd14450254c",
-  "generated_at": "2026-12-25T15:00:07Z",
-  "valid_until": "2026-12-25T15:06:07Z",
+  "snapshot_seq": 15837,
+  "snapshot_id": "snap_4ba882570c4c",
+  "generated_at": "2026-12-25T15:02:35Z",
+  "valid_until": "2026-12-25T15:08:35Z",
   "verification": {
-    "nonce": "71d1739de24cc4a1",
+    "nonce": "9d8db1390b8cd719",
     "echo_required": true,
-    "content_digest": "1b1452d57b283e27"
+    "content_digest": "8a2e8fdab0ebcaf0"
   },
   "coverage": {
-    "state": "partial",
+    "state": "unknown",
     "cloud_verifiable": false,
     "sources_total": 4,
-    "sources_ok": 3,
-    "sources_failed": 1,
-    "sources_truncated": 0,
-    "session_count": 2,
+    "sources_ok": 2,
+    "sources_failed": 2,
+    "sources_truncated": 1,
+    "session_count": 0,
     "reasons": [
-      "SOURCE_FAILED"
+      "SOURCE_FAILED",
+      "SOURCE_TRUNCATED",
+      "COVERAGE_LIMITED",
+      "BUDGET_EXHAUSTED",
+      "SNAPSHOT_DEGRADED",
+      "NO_SESSIONS"
     ],
     "note": "coverage counters are not representable in cloud schema 2.0; state reflects local collector flags only and is not cloud-verifiable"
   },
@@ -29,73 +34,36 @@
   },
   "snapshot": {
     "schema_version": "2.0",
-    "snapshot_id": "snap_4dd14450254c",
-    "generated_at": "2026-12-25T15:00:07Z",
-    "skew_ms": 54,
-    "degraded": false,
+    "snapshot_id": "snap_4ba882570c4c",
+    "generated_at": "2026-12-25T15:02:35Z",
+    "skew_ms": 4133,
+    "degraded": true,
     "sources": [
       {
         "name": "codex",
         "ok": true,
-        "observed_at": "2026-12-25T15:00:07.089823Z",
+        "observed_at": "2026-12-25T15:02:35.404593Z",
         "unavailable_reason": null
       },
       {
         "name": "workbuddy",
         "ok": true,
-        "observed_at": "2026-12-25T15:00:07.101443Z",
+        "observed_at": "2026-12-25T15:02:37.337513Z",
         "unavailable_reason": null
       },
       {
         "name": "antigravity",
-        "ok": true,
-        "observed_at": "2026-12-25T15:00:07.106154Z",
-        "unavailable_reason": null
+        "ok": false,
+        "observed_at": "2026-12-25T15:02:37.363880Z",
+        "unavailable_reason": "BUDGET_EXHAUSTED"
       },
       {
         "name": "opencode",
         "ok": false,
-        "observed_at": "2026-12-25T15:00:07.144515Z",
+        "observed_at": "2026-12-25T15:02:39.538304Z",
         "unavailable_reason": "NOT_INSTALLED"
       }
     ],
-    "sessions": [
-      {
-        "agent_type": "antigravity",
-        "session_ref": "s_de8c188086ad",
-        "package_id": null,
-        "role": "main",
-        "execution_status": "OFFLINE",
-        "last_turn_outcome": "unknown",
-        "last_turn_at": null,
-        "observed_at": "2026-12-25T15:00:07.106154Z",
-        "last_activity_at": "2026-12-25T14:54:36.430103Z",
-        "stale": true,
-        "confidence": "HIGH",
-        "repo_ref": null,
-        "worktree_ref": null,
-        "branch_ref": null,
-        "head": null,
-        "unavailable_reason": "NO_BINDING"
-      },
-      {
-        "agent_type": "antigravity",
-        "session_ref": "s_d669663ed25e",
-        "package_id": null,
-        "role": "main",
-        "execution_status": "OFFLINE",
-        "last_turn_outcome": "unknown",
-        "last_turn_at": null,
-        "observed_at": "2026-12-25T15:00:07.106154Z",
-        "last_activity_at": "2026-12-25T14:51:46.475748Z",
-        "stale": true,
-        "confidence": "HIGH",
-        "repo_ref": null,
-        "worktree_ref": null,
-        "branch_ref": null,
-        "head": null,
-        "unavailable_reason": "NO_BINDING"
-      }
-    ]
+    "sessions": []
   }
 }
